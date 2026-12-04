@@ -11,7 +11,9 @@ use craft\helpers\FileHelper;
 
 // PHPUnit handles errors, so Craft's error handler is left out.
 define('YII_ENABLE_ERROR_HANDLER', false);
-defined('YII_DEBUG') || define('YII_DEBUG', true);
+if (!defined('YII_DEBUG')) {
+	define('YII_DEBUG', true);
+}
 define('YII_ENV', 'test');
 
 $vendorPath = dirname(__DIR__) . '/vendor';
