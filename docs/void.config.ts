@@ -4,6 +4,7 @@ export default defineConfig({
 	cloudflare: {
 		compatibility_date: '2026-11-01',
 		name: 'craft-skip',
+		previews: {},
 		routes: [{ custom_domain: true, pattern: 'craft-skip.somehow-digital.dev' }],
 	},
 });
